@@ -1,0 +1,1 @@
+window.ROVANTIS_CONFIG = {"name":"ROVANTIS AUTOMOTIVE","domain":"https://rovantis.pro","phone":"+306971531004","phoneDisplay":"+30 697 153 1004","whatsapp":"306971531004","email":"info@rovantis.pro","coverage":"Τοπικά με ραντεβού · Πανελλαδικά εξ αποστάσεως","apiBase":"https://rovantis-automotive-backend.onrender.com"};
